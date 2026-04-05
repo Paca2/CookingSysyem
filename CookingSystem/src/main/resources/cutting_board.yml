@@ -1,0 +1,37 @@
+salad:
+  result: salad
+  ingredients:
+    - cabbage
+    - corn
+
+spicy_sauce:
+  result: spicy_sauce
+  ingredients:
+    - pepper
+    - salt
+    - sugar
+
+veggie_mix_ct:
+  result: veggie_mix
+  ingredients:
+    - cabbage
+    - tomato
+
+veggie_mix_ce:
+  result: veggie_mix
+  ingredients:
+    - cabbage
+    - eggplant
+
+veggie_mix_cc:
+  result: veggie_mix
+  ingredients:
+    - cabbage
+    - corn
+
+kimchi:
+  result: kimchi
+  ingredients:
+    - chinese_cabbage
+    - spicy_sauce
+    - garlic
